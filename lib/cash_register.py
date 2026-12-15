@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 class CashRegister:
     """Simulates a cash register for an e-commerce site."""
 
